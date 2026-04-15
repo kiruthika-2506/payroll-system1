@@ -14,6 +14,6 @@ spec:
     spec:
       containers:
       - name: payroll
-        image: payroll-app:latest
+        image: 23mis0389/payroll-app:latest
         ports:
         - containerPort: 8080
