@@ -5,7 +5,7 @@ pipeline {
 
         stage('Checkout') {
             steps {
-                git branch: 'main', url: 'https://github.com/YOUR-REPO/payroll-system.git'
+                git branch: 'main', url: 'https://github.com/kiruthika-2506/payroll-system1.git'
             }
         }
 
